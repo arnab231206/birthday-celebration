@@ -37,16 +37,16 @@ const images = [
 ];
 
 const captions = [
-  "Cutie 🥹",
-  "Baddie 😎",
+  "Mowri 🥹",
+  "Lokkhi🥺",
   "Pretty ✨",
   "My Love 🤍",
   "Sunshine ☀️",
-  "Angel 🪽",
-  "Beautiful 🌸",
-  "Dream Girl 💫",
+  "Pritha😭",
+  "Oindrila🫠",
+  "Bubu🥹",
   "Queen 👑",
-  "Always You 🫶",
+  "Always You 🫶"
 ];
 
 const positions = [
